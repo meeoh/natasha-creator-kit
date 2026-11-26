@@ -1,5 +1,9 @@
 # Changelog / Work Completed
 
+## Golf flag favicon
+
+- The favicon is now a white flagstick in a hole on the site green (`#2f7a4a`) instead of Natasha's face. `favicon.svg` is the source; `favicon.ico` (16/32/48) and `apple-touch-icon.png` (180×180, square for iOS to round) are rendered from it with `rsvg-convert` and ImageMagick. Icon links carry `?v=2` so browsers drop the cached face icon.
+
 ## Favicon and media kit CSS cleanup
 
 - Added `favicon.ico` (16/32/48, circle crop of Natasha's face from `assets/natasha-avatar.jpg`) and a 180×180 `apple-touch-icon.png` at the root, linked from the links page, the media kit and the `/links/` redirect. `/favicon.ico` no longer 404s.

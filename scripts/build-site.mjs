@@ -76,11 +76,10 @@ function featuredPostsHtml(posts = []) {
 function affiliateLinksHtml(links = []) {
   return links.map((link) => {
     const name = escapeHtml(link.name);
-    const label = link.region ? `${name} <em>${escapeHtml(link.region)}</em>` : name;
     const code = link.code ? escapeHtml(link.code) : "";
     const detail = code ? `Code <b>${code}</b>` : escapeHtml(link.detail || "Affiliate link");
     const copyButton = code ? `
-            <button class="copy-code" type="button" data-code="${code}" aria-label="Copy ${name}${link.region ? ` ${escapeHtml(link.region)}` : ""} code ${code}">
+            <button class="copy-code" type="button" data-code="${code}" aria-label="Copy ${name} code ${code}">
               <svg viewBox="0 0 24 24" focusable="false" aria-hidden="true"><path d="M7 9.667a2.667 2.667 0 0 1 2.667-2.667h8.666a2.667 2.667 0 0 1 2.667 2.667v8.666a2.667 2.667 0 0 1-2.667 2.667h-8.666a2.667 2.667 0 0 1-2.667-2.667z" /><path d="M4.012 16.737a2 2 0 0 1-1.012-1.737v-10c0-1.1.9-2 2-2h10c.75 0 1.158.385 1.5 1" /></svg>
               <svg class="check" viewBox="0 0 24 24" focusable="false" aria-hidden="true"><path d="M5 12l5 5l10-10" /></svg>
             </button>` : "";
@@ -89,7 +88,7 @@ function affiliateLinksHtml(links = []) {
             <a class="link-button" href="${escapeHtml(link.url)}" target="_blank" rel="noreferrer"${code ? ` data-code="${code}"` : ""}>
               <span class="link-icon brand-icon${link.logoFill ? " fill" : ""}" aria-hidden="true"><img src="${escapeHtml(link.logo)}" alt="" /></span>
               <span>
-                <strong>${label}</strong>
+                <strong>${name}</strong>
                 <small>${detail}</small>
               </span>
             </a>${copyButton}

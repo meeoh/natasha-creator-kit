@@ -204,12 +204,6 @@ h1 {
   white-space: nowrap;
 }
 
-.link-button em {
-  color: var(--muted);
-  font-style: normal;
-  font-weight: 500;
-}
-
 .link-button small b {
   color: var(--green);
   letter-spacing: .04em;

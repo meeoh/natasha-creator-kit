@@ -84,7 +84,7 @@ Media kit card → /mediakit/
 "Codes and affiliate links" section
 ```
 
-The codes and affiliate links come from `affiliateLinks` in `data/site.json`: `name`, optional `region`, `url`, optional `code`, `logo` (a square brand mark in `assets/brands/*-icon.png`) and optional `logoFill` for logos that are already a full app icon. A card with a code shows it and gets a copy button; tapping the card itself also copies the code before opening the store.
+The codes and affiliate links come from `affiliateLinks` in `data/site.json`: `name`, `url`, optional `code`, `logo` (a square brand mark in `assets/brands/*-icon.png`) and optional `logoFill` for logos that are already a full app icon or a wordmark fitted to a white square. Optional `detail` replaces the "Affiliate link" subtitle on cards without a code. A card with a code shows it and gets a copy button; tapping the card itself also copies the code before opening the store.
 
 The Email icon is a plain `mailto:` link. If clicking it appears to do nothing, the visitor probably does not have a default mail app/handler configured.
 

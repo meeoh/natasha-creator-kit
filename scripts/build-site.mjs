@@ -34,21 +34,6 @@ function formatPercent(value) {
   return Number.isFinite(number) ? `${numberFormatter.format(number)}%` : "—";
 }
 
-function platformLabel(platform = "") {
-  return platform.toLowerCase() === "tiktok" ? "TikTok" : "Instagram";
-}
-
-function categoryLabel(category = "") {
-  const labels = {
-    entertainment: "Personality",
-    places: "Places",
-    play: "Play",
-    products: "Products"
-  };
-
-  return labels[category.toLowerCase()] || category;
-}
-
 function ageRowsHtml(ageRows = []) {
   return ageRows.map((row) => {
     const label = escapeHtml(row.label);
@@ -62,12 +47,9 @@ function ageRowsHtml(ageRows = []) {
 function featuredPostsHtml(posts = []) {
   return posts.map((post) => {
     const title = escapeHtml(post.title || post.url || "Featured post");
-    const category = escapeHtml((post.category || "").toLowerCase());
     const image = post.image ? `\n                  <img src="../${escapeHtml(post.image)}" alt="${title}" loading="lazy" />` : "";
 
-    return `                <a class="featured-post-card ${image ? "has-image" : ""}" data-category="${category}" href="${escapeHtml(post.url)}" target="_blank" rel="noreferrer">${image}
-                  <span class="post-platform">${platformLabel(post.platform)}</span>
-                  <span class="post-category">${categoryLabel(post.category)}</span>
+    return `                <a class="featured-post-card ${image ? "has-image" : ""}" href="${escapeHtml(post.url)}" target="_blank" rel="noreferrer">${image}
                   <span class="post-open">View post ↗</span>
                 </a>`;
   }).join("\n");

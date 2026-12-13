@@ -67,7 +67,7 @@ assets/featured/*.jpg       Optimized featured post thumbnails
 ```txt
 I’m Natasha, a golf content creator documenting the journey from beginner to better — the good shots, the bad shots, the lessons, and everything in between.
 
-I partner with brands to create content for paid media, organic social, and everything in between. If you’re looking for content that feels natural to the golf community, let’s work together!
+I partner with brands to create content for paid media, organic social, and UGC. Let’s work together.
 ```
 
 ## Deployment model
@@ -105,7 +105,7 @@ http://localhost:8080/mediakit/
 - Green/white design on both pages (`--green: #2f7a4a`), Helvetica font stack, no web fonts.
 - No top nav/header.
 - Left profile card is sticky on desktop.
-- CTA label: `Contact for collabs`.
+- CTA label: `Contact me`.
 - The links page at `/` is generated from `index.template.html`; its only JS is a small inline copy-code handler, and email is a plain `mailto:`.
 - Partner carousel logos are duplicated in `mediakit/index.template.html` for seamless scrolling.
 - Featured post filtering is static HTML plus interaction-only JS.

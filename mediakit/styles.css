@@ -194,7 +194,7 @@ h1 {
   min-height: 0;
   padding: 28px;
   display: grid;
-  grid-template-rows: auto 1fr;
+  grid-template-rows: auto auto 1fr;
   align-content: stretch;
   gap: 18px;
   overflow: visible;
@@ -476,6 +476,13 @@ h1 {
 }
 .brand-logo-tile-awesomegolf img {
   max-height: 42px;
+}
+.brand-logo-tile-taylormade {
+  width: 176px;
+  padding-inline: 0;
+}
+.brand-logo-tile-taylormade img {
+  max-height: 34px;
 }
 .brand-logo-tile-rapsodo {
   width: 170px;

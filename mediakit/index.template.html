@@ -23,7 +23,7 @@
           </div>
 
           <div class="profile-copy">
-            <p class="eyebrow">Media kit</p>
+            <p class="eyebrow">UGC Portfolio</p>
             <h1>{{profile.name}}</h1>
             <p class="location">{{profile.location}} · {{profile.category}}</p>
             <p class="bio">{{profile.bio}}</p>
@@ -34,6 +34,25 @@
         </div>
 
         <section class="stats-panel" id="stats" aria-label="Creator stats">
+          <article class="featured-panel">
+            <div class="featured-head">
+              <div>
+                <p class="mini-label">Featured posts</p>
+              </div>
+            </div>
+
+            <div class="filter-pills" role="tablist" aria-label="Filter featured posts">
+              <button class="filter-pill active" type="button" data-filter="all">All</button>
+              <button class="filter-pill" type="button" data-filter="products">Products</button>
+              <button class="filter-pill" type="button" data-filter="entertainment">Personality</button>
+              <button class="filter-pill" type="button" data-filter="places">Places</button>
+            </div>
+
+            <div class="featured-grid">
+{{featuredPosts}}
+            </div>
+          </article>
+
           <div class="insights-head">
             <p class="eyebrow">Insights & data</p>
           </div>
@@ -160,6 +179,9 @@
                     <a class="brand-logo-tile brand-logo-tile-golftown" href="https://www.golftown.com/" target="_blank" rel="noreferrer" aria-label="Golf Town">
                       <img src="../assets/brands/golf-town.png" alt="Golf Town logo" />
                     </a>
+                    <a class="brand-logo-tile brand-logo-tile-taylormade" href="https://www.taylormadegolf.com/" target="_blank" rel="noreferrer" aria-label="TaylorMade">
+                      <img src="../assets/brands/taylormade.svg" alt="TaylorMade logo" />
+                    </a>
                     <a class="brand-logo-tile brand-logo-tile-pur3" href="https://pur3golf.com/" target="_blank" rel="noreferrer" aria-label="PUR3 Golf">
                       <img src="../assets/brands/pur3-golf.png" alt="PUR3 Golf logo" />
                     </a>
@@ -186,6 +208,9 @@
                     <a class="brand-logo-tile brand-logo-tile-golftown" href="https://www.golftown.com/" target="_blank" rel="noreferrer" tabindex="-1" aria-label="Golf Town">
                       <img src="../assets/brands/golf-town.png" alt="" />
                     </a>
+                    <a class="brand-logo-tile brand-logo-tile-taylormade" href="https://www.taylormadegolf.com/" target="_blank" rel="noreferrer" tabindex="-1" aria-label="TaylorMade">
+                      <img src="../assets/brands/taylormade.svg" alt="" />
+                    </a>
                     <a class="brand-logo-tile brand-logo-tile-pur3" href="https://pur3golf.com/" target="_blank" rel="noreferrer" tabindex="-1" aria-label="PUR3 Golf">
                       <img src="../assets/brands/pur3-golf.png" alt="" />
                     </a>
@@ -209,25 +234,6 @@
               </div>
             </article>
 
-            <article class="featured-panel">
-              <div class="featured-head">
-                <div>
-                  <p class="mini-label">Featured posts</p>
-                </div>
-              </div>
-
-              <div class="filter-pills" role="tablist" aria-label="Filter featured posts">
-                <button class="filter-pill active" type="button" data-filter="all">All</button>
-                <button class="filter-pill" type="button" data-filter="products">Products</button>
-                <button class="filter-pill" type="button" data-filter="play">Play</button>
-                <button class="filter-pill" type="button" data-filter="entertainment">Personality</button>
-                <button class="filter-pill" type="button" data-filter="places">Places</button>
-              </div>
-
-              <div class="featured-grid">
-{{featuredPosts}}
-              </div>
-            </article>
           </div>
 
         </section>

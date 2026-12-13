@@ -194,7 +194,7 @@ h1 {
   min-height: 0;
   padding: 28px;
   display: grid;
-  grid-template-rows: auto auto 1fr;
+  grid-template-rows: auto auto auto 1fr;
   align-content: stretch;
   gap: 18px;
   overflow: visible;
@@ -274,7 +274,12 @@ h1 {
 .social-sections {
   min-height: 0;
   display: grid;
-  grid-template-rows: auto auto auto 1fr;
+  grid-template-rows: auto 1fr;
+  gap: 16px;
+}
+.social-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 16px;
 }
 .social-detail-card,
@@ -299,14 +304,14 @@ h1 {
 .social-detail-head a { color: var(--muted); text-decoration: none; font-weight: 850; }
 .metric-row {
   display: grid;
-  grid-template-columns: 1.15fr repeat(3, 1fr);
-  gap: 12px;
+  gap: 10px;
 }
 .mini-stat {
-  min-height: 104px;
+  min-height: 72px;
   display: flex;
-  flex-direction: column;
+  align-items: center;
   justify-content: space-between;
+  gap: 12px;
   border: 1px solid var(--line);
   border-radius: 18px;
   background: rgba(25,24,23,.035);
@@ -391,11 +396,11 @@ h1 {
   line-height: 1.35;
 }
 .mini-stat strong {
-  font-size: clamp(28px, 2.8vw, 48px);
+  font-size: clamp(28px, 2.6vw, 38px);
   line-height: .86;
   letter-spacing: -.04em;
+  white-space: nowrap;
 }
-.hero-stat strong { font-size: clamp(38px, 3.6vw, 64px); }
 .featured-panel,
 .audience-panel,
 .brand-panel {
@@ -743,7 +748,6 @@ h1 {
   .profile-panel { position: relative; top: auto; }
   .stats-panel { height: auto; overflow: visible; }
   .insight-detail-grid { grid-template-columns: 1fr 1fr; }
-  .metric-row { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 @media (max-width: 720px) {
@@ -775,9 +779,8 @@ h1 {
   }
   .primary-button { width: min(100%, 320px); }
   .insights-head { flex-direction: column; }
-  .insight-detail-grid,
-  .metric-row { grid-template-columns: 1fr; }
-  .mini-stat { min-height: 88px; }
+  .insight-detail-grid { grid-template-columns: 1fr; }
+  .social-row { grid-template-columns: 1fr; }
   .social-sections { grid-template-rows: auto; }
   .social-detail-card,
   .featured-panel,
@@ -800,8 +803,6 @@ h1 {
   .profile-panel { padding: 20px 18px 28px; }
   .profile-image-card { width: min(174px, 62%); border-width: 7px; }
   h1 { font-size: clamp(31px, 10vw, 38px); }
-  .metric-row { gap: 10px; }
   .mini-stat strong { font-size: 34px; }
-  .hero-stat strong { font-size: 42px; }
   .featured-post-card { min-height: 230px; }
 }

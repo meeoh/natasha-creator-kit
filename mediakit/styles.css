@@ -163,7 +163,7 @@ body {
   color: var(--green);
   text-transform: uppercase;
   letter-spacing: 0.15em;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 950;
 }
 h1, h2, p { margin-top: 0; }
@@ -251,7 +251,7 @@ h1 {
   color: var(--green);
   text-transform: uppercase;
   letter-spacing: .12em;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 950;
 }
 .pill-list { display: flex; flex-wrap: wrap; gap: 9px; }
@@ -322,7 +322,7 @@ h1 {
 }
 .mini-stat span {
   color: var(--muted);
-  font-size: 12px;
+  font-size: 17px;
   font-weight: 900;
 }
 .metric-label {
@@ -331,12 +331,16 @@ h1 {
   align-items: center;
   gap: 6px;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 17px;
   font-weight: 900;
 }
+.mini-stat .metric-label { display: block; min-width: 0; }
+.mini-stat .metric-label-end { font-size: inherit; white-space: nowrap; }
+.metric-label-end .info-dot { margin-left: 2px; vertical-align: 1px; }
+.info-tooltip { white-space: normal; }
 .mini-label.metric-label {
   color: var(--green);
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 950;
 }
 .info-dot {
@@ -397,7 +401,7 @@ h1 {
   color: var(--green) !important;
   text-transform: uppercase;
   letter-spacing: .12em;
-  font-size: 9px !important;
+  font-size: 10.5px !important;
   font-weight: 950 !important;
 }
 .formula-line {
@@ -570,7 +574,7 @@ h1 {
 }
 .audience-card h4 {
   margin: 0;
-  font-size: 22px;
+  font-size: 19px;
   line-height: 1;
   letter-spacing: -.055em;
   font-weight: 930;
@@ -619,7 +623,7 @@ h1 {
   gap: 10px;
 }
 .audience-legend-row strong {
-  font-size: 22px;
+  font-size: 17px;
   letter-spacing: -.04em;
 }
 .dot {
@@ -644,10 +648,11 @@ h1 {
 }
 .age-meta span,
 .age-meta strong {
-  font-size: 17px;
+  font-size: 15px;
   letter-spacing: -.04em;
   font-weight: 900;
 }
+.age-meta strong { font-size: 17px; }
 .age-track {
   height: 12px;
   overflow: hidden;
@@ -854,9 +859,9 @@ h1 {
 }
 .featured-post figcaption span {
   color: var(--muted);
-  font-size: 13px;
+  font-size: 17px;
   line-height: 1.3;
-  font-weight: 750;
+  font-weight: 400;
 }
 .featured-empty {
   grid-column: 1 / -1;
@@ -889,6 +894,9 @@ h1 {
   .stats-panel { height: auto; overflow: visible; }
   .insight-detail-grid { grid-template-columns: 1fr 1fr; }
 }
+@media (min-width: 721px) and (max-width: 1020px) {
+  .mini-stat .metric-label { font-size: 15px; }
+}
 
 @media (max-width: 720px) {
   .page-shell {
@@ -912,7 +920,9 @@ h1 {
   .profile-image-card { width: min(188px, 64%); }
   .profile-copy { margin-top: 22px; }
   h1 { font-size: clamp(34px, 10vw, 42px); }
-  .location { font-size: 15px; }
+  .location,
+  .mini-stat span,
+  .metric-label { font-size: 15px; }
   .bio {
     font-size: 15px;
     line-height: 1.5;
@@ -934,6 +944,11 @@ h1 {
   .featured-head { flex-direction: column; }
   .audience-grid { grid-template-columns: 1fr; }
   .audience-card-head { flex-direction: column; }
+  .audience-card h4 { font-size: 17px; }
+  .audience-legend-row,
+  .age-meta span { font-size: 14px; }
+  .audience-legend-row strong,
+  .age-meta strong { font-size: 15px; }
   .featured-grid { gap: 8px; }
   .featured-post-card { min-height: 0; border-radius: 14px; }
   .featured-post figcaption { gap: 3px; margin-top: 14px; padding: 0; }
@@ -953,4 +968,5 @@ h1 {
   .profile-image-card { width: min(174px, 62%); border-width: 7px; }
   h1 { font-size: clamp(31px, 10vw, 38px); }
   .mini-stat strong { font-size: 34px; }
+  .mini-stat .metric-label { font-size: 14px; }
 }

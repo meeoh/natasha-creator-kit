@@ -6,7 +6,7 @@ A static GitHub Pages links page and media kit for Natasha Golfing:
 
 ```txt
 https://natashagolfing.com/           links page
-https://natashagolfing.com/mediakit/  media kit
+https://natashagolfing.com/portfolio/  media kit (portfolio)
 https://natashagolfing.com/links      redirects to /
 ```
 
@@ -40,7 +40,7 @@ The GitHub Pages workflow also runs that build command before deploy, so pushing
 
 Instagram and TikTok stats are manual only. Do not add automatic social refresh jobs or client-side JSON fetches for visible stats/profile content.
 
-There should be no flash of stale placeholder content. The visible content should be present in the generated static `index.html` and `mediakit/index.html`.
+There should be no flash of stale placeholder content. The visible content should be present in the generated static `index.html` and `portfolio/index.html`.
 
 ## Main files
 
@@ -50,10 +50,10 @@ scripts/build-site.mjs      Generates both pages from data/site.json
 index.template.html         Links-page HTML template
 index.html                  Generated Linktree-style links page (site root)
 styles.css                  Links page styling
-mediakit/index.template.html Media-kit HTML template
-mediakit/index.html         Generated static media-kit page
-mediakit/styles.css         Media-kit styling
-mediakit/script.js          Small interaction-only JS for filters/carousel sizing
+portfolio/index.template.html Media-kit HTML template
+portfolio/index.html         Generated static media-kit page
+portfolio/styles.css         Media-kit styling
+portfolio/script.js          Small interaction-only JS for filters/carousel sizing
 links/index.html            Hand-written redirect from /links to /
 CNAME                       Custom domain for GitHub Pages
 .github/workflows/pages.yml GitHub Pages deploy + static generation
@@ -97,7 +97,7 @@ Open:
 
 ```txt
 http://localhost:8080
-http://localhost:8080/mediakit/
+http://localhost:8080/portfolio/
 ```
 
 ## Design notes
@@ -107,13 +107,13 @@ http://localhost:8080/mediakit/
 - Left profile card is sticky on desktop.
 - CTA label: `Contact me`.
 - The links page at `/` is generated from `index.template.html`; its only JS is a small inline copy-code handler, and email is a plain `mailto:`.
-- Partner carousel logos are duplicated in `mediakit/index.template.html` for seamless scrolling.
+- Partner carousel logos are duplicated in `portfolio/index.template.html` for seamless scrolling.
 - Featured post filtering is static HTML plus interaction-only JS.
 
 ## Future maintenance rules
 
 - Edit `data/site.json` for content/stats changes.
-- Edit `index.template.html` / `mediakit/index.template.html` for layout/markup changes, then regenerate.
-- Edit `styles.css` for links-page styles, `mediakit/styles.css` for media-kit styles.
+- Edit `index.template.html` / `portfolio/index.template.html` for layout/markup changes, then regenerate.
+- Edit `styles.css` for links-page styles, `portfolio/styles.css` for media-kit styles.
 - Keep social stats manual unless explicitly asked to build a different workflow.
 - Do not commit secrets.

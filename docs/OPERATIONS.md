@@ -30,7 +30,7 @@ GitHub Actions runs:
 node scripts/build-site.mjs
 ```
 
-That generates `index.html` (links page) and `mediakit/index.html` before upload. Social stats are never refreshed automatically.
+That generates `index.html` (links page) and `portfolio/index.html` before upload. Social stats are never refreshed automatically.
 
 ## Local preview
 
@@ -43,7 +43,7 @@ Open:
 
 ```txt
 http://localhost:8080
-http://localhost:8080/mediakit/
+http://localhost:8080/portfolio/
 ```
 
 ## Custom domain
@@ -58,7 +58,7 @@ GitHub Pages should serve:
 
 ```txt
 https://natashagolfing.com/           links page
-https://natashagolfing.com/mediakit/  media kit
+https://natashagolfing.com/portfolio/  media kit (portfolio)
 https://natashagolfing.com/links      redirects to /
 ```
 
@@ -80,7 +80,7 @@ Layout, top to bottom:
 ```txt
 Avatar, name, intro
 Icon row: Instagram, TikTok, YouTube, Email (no text, aria-labels only)
-Media kit card → /mediakit/
+Media kit card → /portfolio/
 "Codes and affiliate links" section
 ```
 
@@ -98,13 +98,13 @@ Design rules:
 
 ## Updating partner logos
 
-Partner logos live in `assets/brands/` and are referenced twice in `mediakit/index.template.html` because the carousel repeats one logo set for seamless scrolling.
+Partner logos live in `assets/brands/` and are referenced twice in `portfolio/index.template.html` because the carousel repeats one logo set for seamless scrolling.
 
 When replacing a partner logo:
 
 1. Add the optimized local asset under `assets/brands/`.
-2. Update both repeated carousel logo sets in `mediakit/index.template.html`.
-3. Add or adjust a logo-specific CSS class in `mediakit/styles.css` for alignment/sizing.
+2. Update both repeated carousel logo sets in `portfolio/index.template.html`.
+3. Add or adjust a logo-specific CSS class in `portfolio/styles.css` for alignment/sizing.
 4. Run `node scripts/build-site.mjs`.
 5. Preview locally and verify the logo is visually aligned in the carousel before pushing.
 

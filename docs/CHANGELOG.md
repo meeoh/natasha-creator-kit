@@ -1,5 +1,11 @@
 # Changelog / Work Completed
 
+## Media kit moves to /portfolio/ and text sizing
+
+- The media kit now lives at `/portfolio/` (folder `portfolio/`); `/mediakit/` is a hand-written redirect page to it, like `/links/`, so old shared links keep working. The links-page card points at `/portfolio/`.
+- Right-column grey text (stat labels, featured captions) now matches the grey line under Natasha's name (17px, 15px on phones). "Average engagement" steps down to 15px at 721–1020px and 14px at ≤420px so it stays on one line; featured captions stay 11px on phones, where 15px ran to four lines under each 88px tile. Captions are normal weight.
+- Audience text is smaller (headings 19px, values 17px, labels 15px; 17/15/14 on phones) and the green uppercase labels are bigger (11px → 13px; tooltip headers 9px → 10.5px).
+
 ## Codes and affiliate links: Khalhon and Cloudy Golf
 
 - Removed both Vistaget cards (Canada and US), their logo and the now-unused `region` field.

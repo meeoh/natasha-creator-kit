@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="Natasha Golfing creator media kit with manually updated Instagram and TikTok stats." />
     <title>Natasha Golfing Media Kit</title>
-    <link rel="canonical" href="https://natashagolfing.com/mediakit/" />
+    <link rel="canonical" href="https://natashagolfing.com/portfolio/" />
     <link rel="icon" href="/favicon.ico?v=2" sizes="32x32" />
     <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
@@ -18,16 +18,18 @@
         <div class="left-rail">
         <section class="profile-panel">
           <div class="profile-image-card">
-            <img src="../{{profile.avatar}}" alt="{{profile.name}} profile" />
+            <img src="../assets/natasha-avatar.jpg" alt="Natasha Golfing profile" />
             <div class="image-badge">Golf · Lifestyle · UGC</div>
           </div>
 
           <div class="profile-copy">
             <p class="eyebrow">UGC Portfolio</p>
-            <h1>{{profile.name}}</h1>
-            <p class="location">{{profile.location}} · {{profile.category}}</p>
-            <p class="bio">{{profile.bio}}</p>
-            <a class="primary-button profile-cta" href="mailto:{{profile.email}}">Contact me</a>
+            <h1>Natasha Golfing</h1>
+            <p class="location">Canada · Content creator · Golf &amp; lifestyle</p>
+            <p class="bio">I’m Natasha, a golf content creator documenting the journey from beginner to better — the good shots, the bad shots, the lessons, and everything in between.
+
+I partner with brands to create content for paid media, organic social, and UGC. Let’s work together.</p>
+            <a class="primary-button profile-cta" href="mailto:natashagolfing@gmail.com">Contact me</a>
           </div>
         </section>
 
@@ -38,11 +40,106 @@
             <div class="featured-head">
               <p class="mini-label" id="featured-label">Featured posts</p>
               <select class="featured-select" data-featured-select aria-labelledby="featured-label">
-{{featuredOptions}}
+                  <option value="0">Product</option>
+                  <option value="1">Places</option>
+                  <option value="2">Fits</option>
+                  <option value="3">Apps</option>
               </select>
             </div>
 
-{{featuredGroups}}
+            <section class="featured-group" data-featured-group="0" aria-label="Product posts">
+              <div class="featured-grid">
+                  <figure class="featured-post">
+                  <a class="featured-post-card has-image" href="https://www.instagram.com/p/Df7I22mt8my/" target="_blank" rel="noreferrer">
+                    <img src="../assets/featured/Df7I22mt8my.jpg" alt="Vistaget Rangefinder" loading="lazy" />
+                    <span class="post-open">View post ↗</span>
+                  </a>
+                  <figcaption><strong>Vistaget Rangefinder</strong><span>Skit highlighting product features</span></figcaption>
+                  </figure>
+                  <figure class="featured-post">
+                  <a class="featured-post-card has-image" href="https://www.instagram.com/p/DdthePKRI5u/" target="_blank" rel="noreferrer">
+                    <img src="../assets/featured/DdthePKRI5u.jpg" alt="Sun Mountain Sports Bag" loading="lazy" />
+                    <span class="post-open">View post ↗</span>
+                  </a>
+                  <figcaption><strong>Sun Mountain Sports Bag</strong><span>ASMR unboxing and packing</span></figcaption>
+                  </figure>
+                  <figure class="featured-post">
+                  <a class="featured-post-card has-image" href="https://www.instagram.com/p/DZPxSoUxpm6/" target="_blank" rel="noreferrer">
+                    <img src="../assets/featured/DZPxSoUxpm6.jpg" alt="Trust Golf Ball" loading="lazy" />
+                    <span class="post-open">View post ↗</span>
+                  </a>
+                  <figcaption><strong>Trust Golf Ball</strong><span>Funny, trendy and shareable</span></figcaption>
+                  </figure>
+              </div>
+            </section>
+            <section class="featured-group" data-featured-group="1" aria-label="Places posts" hidden>
+              <div class="featured-grid">
+                  <figure class="featured-post">
+                  <a class="featured-post-card has-image" href="https://www.instagram.com/reel/DdmFqZiBdrn/" target="_blank" rel="noreferrer">
+                    <img src="../assets/featured/DdmFqZiBdrn.jpg" alt="Niagara Golf" loading="lazy" />
+                    <span class="post-open">View post ↗</span>
+                  </a>
+                  <figcaption><strong>Niagara Golf</strong><span>Voiceover travel review</span></figcaption>
+                  </figure>
+                  <figure class="featured-post">
+                  <a class="featured-post-card has-image" href="https://www.instagram.com/p/DfHgYtdNxyk/" target="_blank" rel="noreferrer">
+                    <img src="../assets/featured/DfHgYtdNxyk.jpg" alt="Golf Town Sale" loading="lazy" />
+                    <span class="post-open">View post ↗</span>
+                  </a>
+                  <figcaption><strong>Golf Town Sale</strong><span>Skit with store focus</span></figcaption>
+                  </figure>
+                  <figure class="featured-post">
+                  <a class="featured-post-card has-image" href="https://www.instagram.com/p/DcWBzOGRWJ5/" target="_blank" rel="noreferrer">
+                    <img src="../assets/featured/DcWBzOGRWJ5.jpg" alt="Badlands Waterloo" loading="lazy" />
+                    <span class="post-open">View post ↗</span>
+                  </a>
+                  <figcaption><strong>Badlands Waterloo</strong><span>Voiceover experience review</span></figcaption>
+                  </figure>
+              </div>
+            </section>
+            <section class="featured-group" data-featured-group="2" aria-label="Fits posts" hidden>
+              <div class="featured-grid">
+                  <figure class="featured-post">
+                  <a class="featured-post-card has-image" href="https://www.instagram.com/p/DcvUWuMgXPX/" target="_blank" rel="noreferrer">
+                    <img src="../assets/featured/DcvUWuMgXPX.jpg" alt="Hazard Hunters" loading="lazy" />
+                    <span class="post-open">View post ↗</span>
+                  </a>
+                  <figcaption><strong>Hazard Hunters</strong><span>Talking head fit review</span></figcaption>
+                  </figure>
+                  <figure class="featured-post">
+                  <a class="featured-post-card has-image" href="https://www.instagram.com/p/DfXfKDmMGPK/" target="_blank" rel="noreferrer">
+                    <img src="../assets/featured/DfXfKDmMGPK.jpg" alt="Levelwear unboxing" loading="lazy" />
+                    <span class="post-open">View post ↗</span>
+                  </a>
+                  <figcaption><strong>Levelwear unboxing</strong><span>Talking head fit review</span></figcaption>
+                  </figure>
+                  <figure class="featured-post">
+                  <a class="featured-post-card has-image" href="https://www.instagram.com/p/DgNp7zpsKG0/" target="_blank" rel="noreferrer">
+                    <img src="../assets/featured/DgNp7zpsKG0.jpg" alt="Levelwear sale" loading="lazy" />
+                    <span class="post-open">View post ↗</span>
+                  </a>
+                  <figcaption><strong>Levelwear sale</strong><span>Try-on with voiceover</span></figcaption>
+                  </figure>
+              </div>
+            </section>
+            <section class="featured-group" data-featured-group="3" aria-label="Apps posts" hidden>
+              <div class="featured-grid">
+                  <figure class="featured-post">
+                  <a class="featured-post-card has-image" href="https://www.instagram.com/reel/DdRKQG2RsIW/" target="_blank" rel="noreferrer">
+                    <img src="../assets/featured/DdRKQG2RsIW.jpg" alt="Swing Replay" loading="lazy" />
+                    <span class="post-open">View post ↗</span>
+                  </a>
+                  <figcaption><strong>Swing Replay</strong><span>Talking Head App Review</span></figcaption>
+                  </figure>
+                  <figure class="featured-post">
+                  <a class="featured-post-card has-image" href="https://www.instagram.com/reel/DfrwGayN4_u/" target="_blank" rel="noreferrer">
+                    <img src="../assets/featured/DfrwGayN4_u.jpg" alt="Awesome Golf" loading="lazy" />
+                    <span class="post-open">View post ↗</span>
+                  </a>
+                  <figcaption><strong>Awesome Golf</strong><span>Trendy edit for a golf simulator software</span></figcaption>
+                  </figure>
+              </div>
+            </section>
           </article>
 
           <article class="brand-panel" aria-label="Brand collaborations">
@@ -124,7 +221,7 @@
                     <span class="platform-icon" aria-hidden="true">
                       <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r="0.6" fill="currentColor" /></svg>
                     </span>
-                    <p class="mini-label"><a href="{{profile.instagramUrl}}" target="_blank" rel="noreferrer">Instagram</a></p>
+                    <p class="mini-label"><a href="https://instagram.com/natashagolfing" target="_blank" rel="noreferrer">Instagram</a></p>
                   </div>
                   <div class="metric-row">
                     <div class="mini-stat">
@@ -138,15 +235,15 @@
                           </span>
                         </button></span>
                       </div>
-                      <strong>{{stats.instagram.avgEngagementRate}}</strong>
+                      <strong>8.5%</strong>
                     </div>
                     <div class="mini-stat">
                       <span>Average views</span>
-                      <strong>{{stats.instagram.avgViews}}</strong>
+                      <strong>22.2K</strong>
                     </div>
                     <div class="mini-stat">
                       <span>Reach rate</span>
-                      <strong>{{stats.instagram.reachRate}}</strong>
+                      <strong>73%</strong>
                     </div>
                   </div>
                 </article>
@@ -156,7 +253,7 @@
                     <span class="platform-icon" aria-hidden="true">
                       <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3v12.5a3.5 3.5 0 1 1-3.5-3.5" /><path d="M13 3c.4 2.8 2.6 4.8 5.5 5" /></svg>
                     </span>
-                    <p class="mini-label"><a href="{{profile.tiktokUrl}}" target="_blank" rel="noreferrer">TikTok</a></p>
+                    <p class="mini-label"><a href="https://www.tiktok.com/@natashagolfing" target="_blank" rel="noreferrer">TikTok</a></p>
                   </div>
                   <div class="metric-row">
                     <div class="mini-stat">
@@ -170,15 +267,15 @@
                           </span>
                         </button></span>
                       </div>
-                      <strong>{{stats.tiktok.engagementRate}}</strong>
+                      <strong>5.2%</strong>
                     </div>
                     <div class="mini-stat">
                       <span>Total post views</span>
-                      <strong>{{stats.tiktok.totalViews}}</strong>
+                      <strong>2.5M</strong>
                     </div>
                     <div class="mini-stat">
                       <span>Profile views</span>
-                      <strong>{{stats.tiktok.profileViews}}</strong>
+                      <strong>45K</strong>
                     </div>
                   </div>
                 </article>
@@ -205,7 +302,7 @@
                   <div class="audience-card-head">
                     <h4>Gender</h4>
                   </div>
-                  <div class="gender-arc-wrap" aria-label="Gender split: men {{audience.gender.men}} percent, women {{audience.gender.women}} percent">
+                  <div class="gender-arc-wrap" aria-label="Gender split: men 52 percent, women 48 percent">
                     <svg class="gender-arc" viewBox="0 0 260 150" role="img" aria-hidden="true">
                       <path class="gender-arc-base" d="M 30 120 A 100 100 0 0 1 230 120" pathLength="100" />
                       <path class="gender-arc-men" d="M 30 120 A 100 100 0 0 1 230 120" pathLength="100" />
@@ -214,11 +311,11 @@
                   <div class="audience-legend">
                     <div class="audience-legend-row">
                       <span><i class="dot men-dot"></i>Men</span>
-                      <strong>{{audience.gender.menPercent}}</strong>
+                      <strong>52%</strong>
                     </div>
                     <div class="audience-legend-row">
                       <span><i class="dot women-dot"></i>Women</span>
-                      <strong>{{audience.gender.womenPercent}}</strong>
+                      <strong>48%</strong>
                     </div>
                   </div>
                 </div>
@@ -228,7 +325,11 @@
                     <h4>Age</h4>
                   </div>
                   <div class="age-bars" aria-label="Age split: 18 to 24 15.6 percent, 25 to 34 40.4 percent, 35 to 44 22.5 percent, 45 to 54 12.3 percent, 55 plus 9.2 percent">
-{{audience.ageRows}}
+                    <div class="age-row" style="--value: 15.6%"><div class="age-meta"><span>18–24</span><strong>15.6%</strong></div><div class="age-track"><i></i></div></div>
+                    <div class="age-row" style="--value: 40.4%"><div class="age-meta"><span>25–34</span><strong>40.4%</strong></div><div class="age-track"><i></i></div></div>
+                    <div class="age-row" style="--value: 22.5%"><div class="age-meta"><span>35–44</span><strong>22.5%</strong></div><div class="age-track"><i></i></div></div>
+                    <div class="age-row" style="--value: 12.3%"><div class="age-meta"><span>45–54</span><strong>12.3%</strong></div><div class="age-track"><i></i></div></div>
+                    <div class="age-row" style="--value: 9.2%"><div class="age-meta"><span>55+</span><strong>9.2%</strong></div><div class="age-track"><i></i></div></div>
                   </div>
                 </div>
               </div>

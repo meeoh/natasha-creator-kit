@@ -4,7 +4,7 @@ A static links page and media kit for Natasha Golfing, served at:
 
 ```txt
 https://natashagolfing.com/           links page
-https://natashagolfing.com/mediakit/  media kit
+https://natashagolfing.com/portfolio/  media kit (portfolio)
 ```
 
 `https://natashagolfing.com/links` redirects to `/` so older shared links keep working.
@@ -23,7 +23,7 @@ To update the site:
 2. Commit the change.
 3. Push to `main`.
 
-GitHub Pages runs `node scripts/build-site.mjs`, which generates static `index.html` and `mediakit/index.html` from `data/site.json` before deploying. There is no client-side stats/profile fetch, so the page does not flash old placeholder content.
+GitHub Pages runs `node scripts/build-site.mjs`, which generates static `index.html` and `portfolio/index.html` from `data/site.json` before deploying. There is no client-side stats/profile fetch, so the page does not flash old placeholder content.
 
 ## No automatic social stats updates
 
@@ -33,11 +33,12 @@ Instagram and TikTok stats are manual only. This repo only generates static HTML
 
 - `data/site.json` — one editable source of truth for content, stats, and the codes/affiliate links
 - `index.template.html` — links-page HTML template
-- `mediakit/index.template.html` — media-kit HTML template
+- `portfolio/index.template.html` — media-kit HTML template
 - `scripts/build-site.mjs` — local/GitHub Pages generator from `data/site.json` to static HTML
 - `index.html`, `styles.css` — generated Linktree-style links page and its styling
-- `mediakit/index.html`, `mediakit/styles.css`, `mediakit/script.js` — generated media kit page and its styling/JS
+- `portfolio/index.html`, `portfolio/styles.css`, `portfolio/script.js` — generated media kit page and its styling/JS
 - `links/index.html` — hand-written redirect from `/links` to `/`
+- `mediakit/index.html` — hand-written redirect from the old `/mediakit/` to `/portfolio/`
 - `assets/` — images, partner logos, and featured thumbnails
 - `CNAME` — custom domain for `natashagolfing.com`
 - `.github/workflows/pages.yml` — GitHub Pages deploy
@@ -55,7 +56,7 @@ Open:
 
 ```txt
 http://localhost:8080
-http://localhost:8080/mediakit/
+http://localhost:8080/portfolio/
 ```
 
 ## GitHub Pages deploy

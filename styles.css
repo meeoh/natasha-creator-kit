@@ -115,7 +115,7 @@ h1 {
 .intro {
   max-width: 390px;
   margin: clamp(12px, 1.8dvh, 16px) auto clamp(16px, 2.5dvh, 22px);
-  color: #3b3734;
+  color: var(--muted);
   font-size: clamp(14px, 2.1dvh, 16px);
   line-height: 1.42;
   font-weight: 600;

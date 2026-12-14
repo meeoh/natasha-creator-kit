@@ -145,19 +145,22 @@
       "title": "Fits",
       "posts": [
         {
-          "title": "Fits post",
+          "title": "Hazard Hunters",
+          "caption": "Talking head fit review",
           "platform": "instagram",
           "url": "https://www.instagram.com/p/DcvUWuMgXPX/",
           "image": "assets/featured/DcvUWuMgXPX.jpg"
         },
         {
-          "title": "Fits post",
+          "title": "Levelwear unboxing",
+          "caption": "Talking head fit review",
           "platform": "instagram",
           "url": "https://www.instagram.com/p/DfXfKDmMGPK/",
           "image": "assets/featured/DfXfKDmMGPK.jpg"
         },
         {
-          "title": "Fits post",
+          "title": "Levelwear sale",
+          "caption": "Try-on with voiceover",
           "platform": "instagram",
           "url": "https://www.instagram.com/p/DgNp7zpsKG0/",
           "image": "assets/featured/DgNp7zpsKG0.jpg"
@@ -168,13 +171,15 @@
       "title": "Apps",
       "posts": [
         {
-          "title": "Apps post",
+          "title": "Swing Replay",
+          "caption": "Talking Head App Review",
           "platform": "instagram",
           "url": "https://www.instagram.com/reel/DdRKQG2RsIW/",
           "image": "assets/featured/DdRKQG2RsIW.jpg"
         },
         {
-          "title": "Apps post",
+          "title": "Awesome Golf",
+          "caption": "Trendy edit for a golf simulator software",
           "platform": "instagram",
           "url": "https://www.instagram.com/reel/DfrwGayN4_u/",
           "image": "assets/featured/DfrwGayN4_u.jpg"

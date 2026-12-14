@@ -119,19 +119,22 @@
       "title": "Places",
       "posts": [
         {
-          "title": "Places post",
+          "title": "Niagara Golf",
+          "caption": "Voiceover travel review",
           "platform": "instagram",
           "url": "https://www.instagram.com/reel/DdmFqZiBdrn/",
           "image": "assets/featured/DdmFqZiBdrn.jpg"
         },
         {
-          "title": "Places post",
+          "title": "Golf Town Sale",
+          "caption": "Skit with store focus",
           "platform": "instagram",
           "url": "https://www.instagram.com/p/DfHgYtdNxyk/",
           "image": "assets/featured/DfHgYtdNxyk.jpg"
         },
         {
-          "title": "Places post",
+          "title": "Badlands Waterloo",
+          "caption": "Voiceover experience review",
           "platform": "instagram",
           "url": "https://www.instagram.com/p/DcWBzOGRWJ5/",
           "image": "assets/featured/DcWBzOGRWJ5.jpg"

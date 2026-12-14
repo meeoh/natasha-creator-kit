@@ -88,66 +88,98 @@
       { "label": "55+", "value": 9.2 }
     ]
   },
-  "featuredPosts": [
+  "featuredGroups": [
     {
-      "title": "Product feature",
-      "platform": "instagram",
-      "url": "https://www.instagram.com/p/Df7I22mt8my/",
-      "image": "assets/featured/Df7I22mt8my.jpg"
+      "title": "Product",
+      "posts": [
+        {
+          "title": "Product post",
+          "platform": "instagram",
+          "url": "https://www.instagram.com/p/Df7I22mt8my/",
+          "image": "assets/featured/Df7I22mt8my.jpg"
+        },
+        {
+          "title": "Product post",
+          "platform": "instagram",
+          "url": "https://www.instagram.com/p/DdthePKRI5u/",
+          "image": "assets/featured/DdthePKRI5u.jpg"
+        },
+        {
+          "title": "Product post",
+          "platform": "instagram",
+          "url": "https://www.instagram.com/p/DZPxSoUxpm6/",
+          "image": "assets/featured/DZPxSoUxpm6.jpg"
+        },
+        {
+          "title": "Product post",
+          "platform": "instagram",
+          "url": "https://www.instagram.com/p/Da21MzDxrDg/",
+          "image": "assets/featured/Da21MzDxrDg.jpg"
+        }
+      ]
     },
     {
-      "title": "Product feature",
-      "platform": "instagram",
-      "url": "https://www.instagram.com/p/DgNp7zpsKG0/",
-      "image": "assets/featured/DgNp7zpsKG0.jpg"
+      "title": "Places",
+      "posts": [
+        {
+          "title": "Places post",
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DdmFqZiBdrn/",
+          "image": "assets/featured/DdmFqZiBdrn.jpg"
+        },
+        {
+          "title": "Places post",
+          "platform": "instagram",
+          "url": "https://www.instagram.com/p/DfHgYtdNxyk/",
+          "image": "assets/featured/DfHgYtdNxyk.jpg"
+        },
+        {
+          "title": "Places post",
+          "platform": "instagram",
+          "url": "https://www.instagram.com/p/DcWBzOGRWJ5/",
+          "image": "assets/featured/DcWBzOGRWJ5.jpg"
+        }
+      ]
     },
     {
-      "title": "Product feature",
-      "platform": "instagram",
-      "url": "https://www.instagram.com/p/DfXfKDmMGPK/",
-      "image": "assets/featured/DfXfKDmMGPK.jpg"
+      "title": "Fits",
+      "posts": [
+        {
+          "title": "Fits post",
+          "platform": "instagram",
+          "url": "https://www.instagram.com/p/DcvUWuMgXPX/",
+          "image": "assets/featured/DcvUWuMgXPX.jpg"
+        },
+        {
+          "title": "Fits post",
+          "platform": "instagram",
+          "url": "https://www.instagram.com/p/DfXfKDmMGPK/",
+          "image": "assets/featured/DfXfKDmMGPK.jpg"
+        },
+        {
+          "title": "Fits post",
+          "platform": "instagram",
+          "url": "https://www.instagram.com/p/DgNp7zpsKG0/",
+          "image": "assets/featured/DgNp7zpsKG0.jpg"
+        }
+      ]
     },
     {
-      "title": "Product feature",
-      "platform": "instagram",
-      "url": "https://www.instagram.com/p/DcvUWuMgXPX/",
-      "image": "assets/featured/DcvUWuMgXPX.jpg"
-    },
-    {
-      "title": "Places post",
-      "platform": "instagram",
-      "url": "https://www.instagram.com/p/DfHgYtdNxyk/",
-      "image": "assets/featured/DfHgYtdNxyk.jpg"
-    },
-    {
-      "title": "Product feature",
-      "platform": "instagram",
-      "url": "https://www.instagram.com/p/DdthePKRI5u/",
-      "image": "assets/featured/DdthePKRI5u.jpg"
-    },
-    {
-      "title": "Entertainment post",
-      "platform": "instagram",
-      "url": "https://www.instagram.com/p/Da21MzDxrDg/",
-      "image": "assets/featured/Da21MzDxrDg.jpg"
-    },
-    {
-      "title": "Product feature",
-      "platform": "instagram",
-      "url": "https://www.instagram.com/p/DZPxSoUxpm6/",
-      "image": "assets/featured/DZPxSoUxpm6.jpg"
-    },
-    {
-      "title": "Places post",
-      "platform": "instagram",
-      "url": "https://www.instagram.com/reel/DdmFqZiBdrn/",
-      "image": "assets/featured/DdmFqZiBdrn.jpg"
-    },
-    {
-      "title": "Product feature",
-      "platform": "instagram",
-      "url": "https://www.instagram.com/reel/DdRKQG2RsIW/",
-      "image": "assets/featured/DdRKQG2RsIW.jpg"
+      "title": "Apps",
+      "posts": [
+        {
+          "title": "Apps post",
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DdRKQG2RsIW/",
+          "image": "assets/featured/DdRKQG2RsIW.jpg"
+        },
+        {
+          "title": "Apps post",
+          "platform": "instagram",
+          "url": "https://www.instagram.com/reel/DfrwGayN4_u/",
+          "image": "assets/featured/DfrwGayN4_u.jpg"
+        }
+      ]
     }
   ]
 }

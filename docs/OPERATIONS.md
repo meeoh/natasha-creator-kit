@@ -110,15 +110,19 @@ When replacing a partner logo:
 
 ## Adding featured posts
 
-Featured posts live in the `featuredPosts` array in `data/site.json`:
+Featured posts live in the `featuredGroups` array in `data/site.json`. Each group shows as a small heading ("Product", "Places", …) above its own grid; groups and posts appear in the order listed:
 
 ```json
 {
-  "title": "Optional internal title",
-  "platform": "instagram",
-  "category": "products",
-  "url": "https://www.instagram.com/p/SHORTCODE/?hl=en",
-  "image": "assets/featured/SHORTCODE.jpg"
+  "title": "Product",
+  "posts": [
+    {
+      "title": "Optional internal title (used as image alt text)",
+      "platform": "instagram",
+      "url": "https://www.instagram.com/p/SHORTCODE/",
+      "image": "assets/featured/SHORTCODE.jpg"
+    }
+  ]
 }
 ```
 

@@ -660,6 +660,14 @@ h1 {
   letter-spacing: -0.055em;
   font-weight: 930;
 }
+.featured-group + .featured-group { margin-top: 18px; }
+.featured-group h4 {
+  margin: 0 0 10px;
+  font-size: 17px;
+  line-height: 1;
+  letter-spacing: -.04em;
+  font-weight: 930;
+}
 .featured-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));

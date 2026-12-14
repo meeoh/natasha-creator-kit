@@ -47,12 +47,21 @@ function ageRowsHtml(ageRows = []) {
 function featuredPostsHtml(posts = []) {
   return posts.map((post) => {
     const title = escapeHtml(post.title || post.url || "Featured post");
-    const image = post.image ? `\n                  <img src="../${escapeHtml(post.image)}" alt="${title}" loading="lazy" />` : "";
+    const image = post.image ? `\n                    <img src="../${escapeHtml(post.image)}" alt="${title}" loading="lazy" />` : "";
 
-    return `                <a class="featured-post-card ${image ? "has-image" : ""}" href="${escapeHtml(post.url)}" target="_blank" rel="noreferrer">${image}
-                  <span class="post-open">View post ↗</span>
-                </a>`;
+    return `                  <a class="featured-post-card ${image ? "has-image" : ""}" href="${escapeHtml(post.url)}" target="_blank" rel="noreferrer">${image}
+                    <span class="post-open">View post ↗</span>
+                  </a>`;
   }).join("\n");
+}
+
+function featuredGroupsHtml(groups = []) {
+  return groups.map((group) => `            <section class="featured-group">
+              <h4>${escapeHtml(group.title)}</h4>
+              <div class="featured-grid">
+${featuredPostsHtml(group.posts)}
+              </div>
+            </section>`).join("\n");
 }
 
 function affiliateLinksHtml(links = []) {
@@ -112,7 +121,7 @@ function replacements(data) {
     },
     html: {
       "audience.ageRows": ageRowsHtml(data.audience.age),
-      featuredPosts: featuredPostsHtml(data.featuredPosts),
+      featuredGroups: featuredGroupsHtml(data.featuredGroups),
       affiliateLinks: affiliateLinksHtml(data.affiliateLinks)
     }
   };

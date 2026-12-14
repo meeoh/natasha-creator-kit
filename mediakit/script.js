@@ -15,3 +15,20 @@ function setupBrandCarousel() {
 }
 
 setupBrandCarousel();
+
+function setupFeaturedSelect() {
+  const select = document.querySelector("[data-featured-select]");
+  if (!select) return;
+
+  const groups = document.querySelectorAll("[data-featured-group]");
+  const showSelected = () => {
+    groups.forEach((group) => {
+      group.hidden = group.dataset.featuredGroup !== select.value;
+    });
+  };
+
+  showSelected();
+  select.addEventListener("change", showSelected);
+}
+
+setupFeaturedSelect();

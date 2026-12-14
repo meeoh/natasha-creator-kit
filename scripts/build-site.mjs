@@ -55,11 +55,14 @@ function featuredPostsHtml(posts = []) {
   }).join("\n");
 }
 
+function featuredOptionsHtml(groups = []) {
+  return groups.map((group, index) => `                  <option value="${index}">${escapeHtml(group.title)}</option>`).join("\n");
+}
+
 function featuredGroupsHtml(groups = []) {
-  return groups.map((group) => `            <section class="featured-group">
-              <h4>${escapeHtml(group.title)}</h4>
+  return groups.map((group, index) => `            <section class="featured-group" data-featured-group="${index}" aria-label="${escapeHtml(group.title)} posts"${index ? " hidden" : ""}>
               <div class="featured-grid">
-${featuredPostsHtml(group.posts)}
+${featuredPostsHtml(group.posts.slice(0, 3))}
               </div>
             </section>`).join("\n");
 }
@@ -121,6 +124,7 @@ function replacements(data) {
     },
     html: {
       "audience.ageRows": ageRowsHtml(data.audience.age),
+      featuredOptions: featuredOptionsHtml(data.featuredGroups),
       featuredGroups: featuredGroupsHtml(data.featuredGroups),
       affiliateLinks: affiliateLinksHtml(data.affiliateLinks)
     }

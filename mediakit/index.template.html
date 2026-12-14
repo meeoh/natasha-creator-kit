@@ -9,7 +9,7 @@
     <link rel="icon" href="/favicon.ico?v=2" sizes="32x32" />
     <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
-    <link rel="stylesheet" href="styles.css?v=20261214-ui44" />
+    <link rel="stylesheet" href="styles.css?v=20261214-ui45" />
   </head>
   <body>
     <div class="noise" aria-hidden="true"></div>
@@ -36,9 +36,10 @@
         <section class="stats-panel" id="stats" aria-label="Creator stats">
           <article class="featured-panel">
             <div class="featured-head">
-              <div>
-                <p class="mini-label">Featured posts</p>
-              </div>
+              <p class="mini-label" id="featured-label">Featured posts</p>
+              <select class="featured-select" data-featured-select aria-labelledby="featured-label">
+{{featuredOptions}}
+              </select>
             </div>
 
 {{featuredGroups}}
@@ -225,6 +226,6 @@
 
     </div>
 
-    <script src="script.js?v=20260704-ui36"></script>
+    <script src="script.js?v=20261214-ui37"></script>
   </body>
 </html>

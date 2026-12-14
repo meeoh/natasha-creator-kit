@@ -9,7 +9,7 @@
     <link rel="icon" href="/favicon.ico?v=2" sizes="32x32" />
     <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
-    <link rel="stylesheet" href="styles.css?v=20261214-ui44" />
+    <link rel="stylesheet" href="styles.css?v=20261214-ui45" />
   </head>
   <body>
     <div class="noise" aria-hidden="true"></div>
@@ -38,13 +38,16 @@ I partner with brands to create content for paid media, organic social, and UGC.
         <section class="stats-panel" id="stats" aria-label="Creator stats">
           <article class="featured-panel">
             <div class="featured-head">
-              <div>
-                <p class="mini-label">Featured posts</p>
-              </div>
+              <p class="mini-label" id="featured-label">Featured posts</p>
+              <select class="featured-select" data-featured-select aria-labelledby="featured-label">
+                  <option value="0">Product</option>
+                  <option value="1">Places</option>
+                  <option value="2">Fits</option>
+                  <option value="3">Apps</option>
+              </select>
             </div>
 
-            <section class="featured-group">
-              <h4>Product</h4>
+            <section class="featured-group" data-featured-group="0" aria-label="Product posts">
               <div class="featured-grid">
                   <a class="featured-post-card has-image" href="https://www.instagram.com/p/Df7I22mt8my/" target="_blank" rel="noreferrer">
                     <img src="../assets/featured/Df7I22mt8my.jpg" alt="Product post" loading="lazy" />
@@ -60,8 +63,7 @@ I partner with brands to create content for paid media, organic social, and UGC.
                   </a>
               </div>
             </section>
-            <section class="featured-group">
-              <h4>Places</h4>
+            <section class="featured-group" data-featured-group="1" aria-label="Places posts" hidden>
               <div class="featured-grid">
                   <a class="featured-post-card has-image" href="https://www.instagram.com/reel/DdmFqZiBdrn/" target="_blank" rel="noreferrer">
                     <img src="../assets/featured/DdmFqZiBdrn.jpg" alt="Places post" loading="lazy" />
@@ -77,8 +79,7 @@ I partner with brands to create content for paid media, organic social, and UGC.
                   </a>
               </div>
             </section>
-            <section class="featured-group">
-              <h4>Fits</h4>
+            <section class="featured-group" data-featured-group="2" aria-label="Fits posts" hidden>
               <div class="featured-grid">
                   <a class="featured-post-card has-image" href="https://www.instagram.com/p/DcvUWuMgXPX/" target="_blank" rel="noreferrer">
                     <img src="../assets/featured/DcvUWuMgXPX.jpg" alt="Fits post" loading="lazy" />
@@ -94,8 +95,7 @@ I partner with brands to create content for paid media, organic social, and UGC.
                   </a>
               </div>
             </section>
-            <section class="featured-group">
-              <h4>Apps</h4>
+            <section class="featured-group" data-featured-group="3" aria-label="Apps posts" hidden>
               <div class="featured-grid">
                   <a class="featured-post-card has-image" href="https://www.instagram.com/reel/DdRKQG2RsIW/" target="_blank" rel="noreferrer">
                     <img src="../assets/featured/DdRKQG2RsIW.jpg" alt="Apps post" loading="lazy" />
@@ -294,6 +294,6 @@ I partner with brands to create content for paid media, organic social, and UGC.
 
     </div>
 
-    <script src="script.js?v=20260704-ui36"></script>
+    <script src="script.js?v=20261214-ui37"></script>
   </body>
 </html>

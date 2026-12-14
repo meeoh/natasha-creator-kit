@@ -424,18 +424,27 @@ h1 {
 }
 .brand-carousel {
   --brand-carousel-width: 720px;
-  --brand-slide-distance: 980px;
-  overflow: hidden;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  cursor: grab;
+  border-radius: 14px;
   mask-image: linear-gradient(to right, transparent, #000 6%, #000 94%, transparent);
 }
+.brand-carousel::-webkit-scrollbar { display: none; }
+.brand-carousel:focus-visible {
+  outline: 2px solid rgba(47, 122, 74, .45);
+  outline-offset: -2px;
+}
+.brand-carousel.is-dragging {
+  cursor: grabbing;
+  user-select: none;
+}
+.brand-carousel.is-dragging .brand-logo-tile { pointer-events: none; }
 .brand-logo-track {
   display: flex;
   width: max-content;
-  animation: brand-carousel-slide 32s linear infinite;
-  will-change: transform;
-}
-.brand-carousel:hover .brand-logo-track {
-  animation-play-state: paused;
 }
 .brand-logo-set {
   display: flex;
@@ -526,12 +535,6 @@ h1 {
 .brand-logo-tile-dark img {
   max-height: 72px;
   filter: invert(1) drop-shadow(0 10px 24px rgba(25,24,23,.12));
-}
-@keyframes brand-carousel-slide {
-  to { transform: translateX(calc(-1 * var(--brand-slide-distance))); }
-}
-@media (prefers-reduced-motion: reduce) {
-  .brand-logo-track { animation: none; }
 }
 .audience-grid {
   display: grid;

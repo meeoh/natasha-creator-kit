@@ -49,9 +49,15 @@ function featuredPostsHtml(posts = []) {
     const title = escapeHtml(post.title || post.url || "Featured post");
     const image = post.image ? `\n                    <img src="../${escapeHtml(post.image)}" alt="${title}" loading="lazy" />` : "";
 
-    return `                  <a class="featured-post-card ${image ? "has-image" : ""}" href="${escapeHtml(post.url)}" target="_blank" rel="noreferrer">${image}
+    const card = `<a class="featured-post-card ${image ? "has-image" : ""}" href="${escapeHtml(post.url)}" target="_blank" rel="noreferrer">${image}
                     <span class="post-open">View post ↗</span>
                   </a>`;
+    // A post with a caption gets its title and caption under the tile; the rest stay a bare tile.
+    if (!post.caption) return `                  ${card}`;
+    return `                  <figure class="featured-post">
+                  ${card}
+                  <figcaption><strong>${title}</strong><span>${escapeHtml(post.caption)}</span></figcaption>
+                  </figure>`;
   }).join("\n");
 }
 

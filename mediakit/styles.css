@@ -194,18 +194,11 @@ h1 {
   min-height: 0;
   padding: 28px;
   display: grid;
-  grid-template-rows: auto auto auto 1fr;
+  grid-template-rows: auto auto 1fr;
   align-content: stretch;
   gap: 18px;
   overflow: visible;
 }
-.insights-head {
-  display: flex;
-  align-items: start;
-  justify-content: space-between;
-  gap: 18px;
-}
-.insights-head .eyebrow { margin: 0; }
 .view-social { flex: 0 0 auto; }
 
 .platform-heading { display: flex; align-items: flex-start; gap: 12px; position: relative; z-index: 1; }
@@ -280,9 +273,14 @@ h1 {
 .social-row {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  gap: 22px;
 }
-.social-detail-card,
+.social-detail-card { min-width: 0; }
+.social-detail-card + .social-detail-card {
+  border-left: 1px solid var(--line);
+  padding-left: 22px;
+}
+.insights-panel,
 .featured-panel,
 .audience-panel,
 .brand-panel {
@@ -401,6 +399,7 @@ h1 {
   letter-spacing: -.04em;
   white-space: nowrap;
 }
+.insights-panel,
 .featured-panel,
 .audience-panel,
 .brand-panel {
@@ -778,11 +777,16 @@ h1 {
     line-height: 1.5;
   }
   .primary-button { width: min(100%, 320px); }
-  .insights-head { flex-direction: column; }
   .insight-detail-grid { grid-template-columns: 1fr; }
   .social-row { grid-template-columns: 1fr; }
+  .social-detail-card + .social-detail-card {
+    border-left: 0;
+    padding-left: 0;
+    border-top: 1px solid var(--line);
+    padding-top: 22px;
+  }
   .social-sections { grid-template-rows: auto; }
-  .social-detail-card,
+  .insights-panel,
   .featured-panel,
   .audience-panel,
   .brand-panel { padding: 18px; }
@@ -798,7 +802,7 @@ h1 {
   .profile-panel,
   .stats-panel,
   .brand-panel,
-  .social-detail-card,
+  .insights-panel,
   .featured-panel,
   .audience-panel { border-radius: 22px; }
   .profile-panel { padding: 20px 18px 28px; }

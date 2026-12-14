@@ -675,28 +675,100 @@ h1 {
   margin-bottom: 16px;
 }
 .featured-panel .featured-head .mini-label { margin: 0; }
+/* Category picker: a soft pill like the page's own pills, ink text, green only for focus and selection.
+   Without JS the native select gets the same look; with JS it is swapped for a button + listbox. */
+.featured-panel { overflow: visible; }
 .featured-select {
-  min-height: 36px;
+  min-height: 38px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   appearance: none;
   -webkit-appearance: none;
-  border: 1px solid rgba(47, 122, 74, .28);
+  border: 1px solid var(--line);
   border-radius: 999px;
-  padding: 0 34px 0 14px;
+  padding: 0 38px 0 16px;
   background:
-    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%232f7a4a' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 14px center,
-    rgba(255,255,255,.78);
-  color: var(--green);
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' fill='none' stroke='%23706b66' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 15px center,
+    rgba(25,24,23,.045);
+  color: var(--ink);
   font: inherit;
   font-size: 14px;
   font-weight: 850;
+  letter-spacing: -.01em;
   cursor: pointer;
-  transition: border-color 180ms ease, box-shadow 180ms ease;
+  transition: background-color 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
 }
-.featured-select:hover { border-color: rgba(47, 122, 74, .5); }
-.featured-select:focus-visible {
+.featured-select[hidden] { display: none; }
+.featured-select:hover {
+  border-color: var(--line-strong);
+  background-color: #fff;
+}
+.featured-select:focus-visible,
+.featured-picker.is-open .featured-select {
   outline: none;
-  border-color: var(--green);
-  box-shadow: 0 0 0 3px rgba(47, 122, 74, .18);
+  border-color: rgba(47, 122, 74, .55);
+  background-color: #fff;
+  box-shadow: 0 0 0 3px rgba(47, 122, 74, .16);
+}
+.featured-picker { position: relative; z-index: 20; }
+.featured-picker .featured-select {
+  padding-right: 14px;
+  background-image: none;
+}
+.featured-picker-chevron {
+  width: 10px;
+  height: 6px;
+  color: var(--muted);
+  transition: transform 180ms ease;
+}
+.featured-picker.is-open .featured-picker-chevron { transform: rotate(180deg); }
+.featured-picker-list {
+  min-width: 188px;
+  position: absolute;
+  left: 0;
+  top: calc(100% + 8px);
+  margin: 0;
+  border: 1px solid var(--line-strong);
+  border-radius: 18px;
+  background: rgba(255,255,255,.96);
+  padding: 6px;
+  list-style: none;
+  box-shadow: 0 16px 36px rgba(54,43,35,.16);
+  backdrop-filter: blur(18px);
+  outline: none;
+  animation: featured-picker-in 150ms ease;
+}
+.featured-picker-list[hidden] { display: none; }
+.featured-picker-option {
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-radius: 12px;
+  padding: 0 12px;
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: -.01em;
+  cursor: pointer;
+  user-select: none;
+}
+.featured-picker-option.is-active { background: rgba(47, 122, 74, .09); }
+.featured-picker-option[aria-selected="true"] { color: var(--green); font-weight: 900; }
+.featured-picker-check {
+  width: 12px;
+  height: 9px;
+  visibility: hidden;
+}
+.featured-picker-option[aria-selected="true"] .featured-picker-check { visibility: visible; }
+@keyframes featured-picker-in {
+  from { opacity: 0; transform: translateY(-4px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .featured-picker-list { animation: none; }
+  .featured-picker-chevron { transition: none; }
 }
 .featured-head h3 {
   max-width: 620px;

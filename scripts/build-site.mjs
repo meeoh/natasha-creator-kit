@@ -1,8 +1,8 @@
 import { readFile, writeFile } from "node:fs/promises";
 
 const siteDataPath = new URL("../data/site.json", import.meta.url);
-const mediaKitTemplatePath = new URL("../mediakit/index.template.html", import.meta.url);
-const mediaKitOutputPath = new URL("../mediakit/index.html", import.meta.url);
+const mediaKitTemplatePath = new URL("../portfolio/index.template.html", import.meta.url);
+const mediaKitOutputPath = new URL("../portfolio/index.html", import.meta.url);
 const linksTemplatePath = new URL("../index.template.html", import.meta.url);
 const linksOutputPath = new URL("../index.html", import.meta.url);
 
